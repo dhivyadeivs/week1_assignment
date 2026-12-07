@@ -11,9 +11,27 @@ def get_grade(marks):
 
 
 def add_student(students):
-	name = input("Enter student's name: ").strip()
-	while not name:
-		name = input("Name cannot be empty. Enter the student's name: ").strip()
+	while True:
+		name = input("Enter student's name: ").strip()
+		if not name:
+			print("Name cannot be empty.")
+			continue
+		if any(student[0].lower() == name.lower() for student in students):
+			print(f"{name} already exists. Please enter a unique name.")
+			continue
+		break
+
+	while True:
+		try:
+			marks = float(input(f"Enter marks for {name} (0-100): "))
+			if 0 <= marks <= 100:
+				break
+			print("Marks must be between 0 and 100.")
+		except ValueError:
+			print("Please enter a valid number.")
+
+	students.append((name, marks, get_grade(marks)))
+	print(f"Added {name}.")
 
 	while True:
 		try:
