@@ -12,8 +12,13 @@ def get_grade(marks):
 
 def add_student(students):
 	name = input("Enter student's name: ").strip()
-	while not name:
-		name = input("Name cannot be empty. Enter the student's name: ").strip()
+	while True:
+		if not name:
+			name = input("Name cannot be empty. Enter the student's name: ").strip()
+		elif any(student[0].casefold() == name.casefold() for student in students):
+			name = input("A student with that name already exists. Enter a different name: ").strip()
+		else:
+			break
 
 	while True:
 		try:
