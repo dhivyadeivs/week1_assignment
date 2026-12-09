@@ -32,11 +32,11 @@
 
 RTCFR framework:
 ### USER VARIABLES 
-- **Who It Is For:** 25-year-old male
-- **Activity Level:** Moderately active (walks 45 mins daily, strength trains 3x/week)
+- **Who It Is For:** 32-year-old female
+- **Activity Level:** Moderately active (walks 30 mins daily, strength trains 3x/week)
 - **Primary Goal:** Sustainable energy and balanced nutrition (maintenance)
 - **Allergies / Intolerances:** None
-- **Dislikes / Exclusions:** Paneer, ragi
+- **Dislikes / Exclusions:** Bitter guord, mushroom
 - **Cooking Preference:** Mix of quick weekday meals and slightly elaborate weekend dishes
 ---
 
